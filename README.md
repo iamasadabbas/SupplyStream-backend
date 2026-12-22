@@ -1,75 +1,30 @@
-# University Store Inventory Management System
+# SupplyStream Backend
 
-This is the backend of the admin panel for the University Store Inventory Management System. It is designed to manage the inventory of a university store, keeping track of stock levels, purchases, sales, and other relevant information.
+API for a university store's inventory system: stock levels, department requests, purchase demands, storage locations and user roles. The admin panel is in [SupplyStream-Frontend](https://github.com/iamasadabbas/SupplyStream-Frontend).
 
-## Contributors
+## Run it locally
 
-- [Asad Abbas](mailto:khanasad92332@gmail.com)
-- [Muneeb Ur Rehman](mailto:muneebabbasi026@gmail.com)
-- [Muhammad Khalil](mailto:iammalikkhalil@outlook.com)
+You need Node.js and a MongoDB server.
 
-## Features
+```bash
+npm install
+npm start
+```
 
-- User authentication and authorization for secure access.
-- CRUD (Create, Read, Update, Delete) operations for managing products, categories, suppliers, etc.
-- Track inventory levels, purchases, sales, and restocking.
-- Generate reports for sales, inventory levels, and more.
-- Intuitive and easy-to-use admin panel.
+Create a `.env` file with these values:
 
-## Technologies Used
+| Variable | Purpose |
+|---|---|
+| `MONGO_URI` | MongoDB connection string |
+| `PORT` | Port the API listens on |
+| `FRONTEND_URL` | Address of the admin panel |
+| `JWT_SECRET`, `JWT_EXPIRE`, `COOKIE_EXPIRE` | Login tokens and cookies |
+| `EMAIL_SERVICE`, `EMAIL_USERNAME`, `EMAIL_PASSWORD`, `EMAIL_FROM` | Password reset emails |
 
-- Node.js
-- Express.js
-- MongoDB
-- JWT (JSON Web Tokens) for authentication
-- Mongoose for MongoDB object modeling
-- Other dependencies can be found in the `package.json` file.
+## Built with
 
-## Getting Started
+Node.js, Express 4, MongoDB with Mongoose, JWT, Multer for uploads and Nodemailer for email.
 
-### Prerequisites
+## Team
 
-- Node.js and npm installed on your machine.
-- MongoDB installed and running.
-
-### Installation
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/iamasadabbas/university-store-backend.git
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd university-store-backend
-   ```
-
-3. Install dependencies:
-
-   ```bash
-   npm install
-   ```
-
-4. Set up environment variables:
-
-   Create a `.env` file in the root directory and configure environment variables like database connection URI, JWT secret, etc.
-
-5. Run the application:
-
-   ```bash
-   npm start
-   ```
-
-6. Access the admin panel:
-
-   Open your web browser and navigate to `http://localhost:3000` (or the port specified in your environment variables) to access the admin panel.
-
-## Contributing
-
-We welcome contributions from the community. If you'd like to contribute to this project, please fork the repository, make your changes, and submit a pull request.
-
-## License
-
-This project is licensed under the [MIT License](LICENSE).
+Built by Asad Abbas, Muneeb Ur Rehman and Muhammad Khalil as a university team project.
